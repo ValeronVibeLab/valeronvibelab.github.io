@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+node_modules/
+.idea/
+.vscode/
+*.zip
+*.7z
+*.exe
