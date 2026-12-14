@@ -1,6 +1,6 @@
 # ValeronVibeLab
 
-Static website for the ValeronVibeLab digital lab. Current site version: **0.2.6**.
+Static website for the ValeronVibeLab digital lab. Current site version: **0.2.7**.
 
 ## Files
 
