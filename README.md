@@ -1,11 +1,13 @@
 # ValeronVibeLab
 
-Static website for the ValeronVibeLab digital lab. Current site version: **0.2.7**.
+Static website for the ValeronVibeLab digital lab. Current site version: **0.2.8**.
 
 ## Files
 
 - `index.html` — self-contained static site (styles, scripts, and images embedded).
 - `resources/GLOBAL_INSTRUCTIONS_RU.md` and `resources/GLOBAL_INSTRUCTIONS_EN.md` — downloadable global instruction templates, available independently of BrainBox releases.
+- `guide.html` — bilingual BrainBox Core setup and user guide.
+- `resources/BRAINBOX_USER_GUIDE_RU.md` and `resources/BRAINBOX_USER_GUIDE_EN.md` — downloadable copies of the guide.
 - `.nojekyll` — retained for GitHub Pages.
 
 ## Local review
