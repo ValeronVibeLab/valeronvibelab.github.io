@@ -63,11 +63,14 @@
     if (version) version.textContent = 'Prototype v0.2.9';
     addVisitCounter();
     addDownloadCounter();
-    var observer = new MutationObserver(function () {
-      addDownloadCounter();
-      updateLanguageCounters();
+    // The site is a small hash-routed SPA. Observe route changes only;
+    // watching the whole app DOM can interfere with rendering after navigation.
+    window.addEventListener('hashchange', function () {
+      window.setTimeout(function () {
+        addDownloadCounter();
+        updateLanguageCounters();
+      }, 0);
     });
-    observer.observe(document.querySelector('#app') || document.body, { childList: true, subtree: true });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
