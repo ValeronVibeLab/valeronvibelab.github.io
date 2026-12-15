@@ -1,6 +1,8 @@
 # ValeronVibeLab
 
-Static website for the ValeronVibeLab digital lab. Current site version: **0.2.8**.
+Static website for the ValeronVibeLab digital lab. Current site version: **0.2.9**.
+
+The site displays the portable ZIP download count from the public GitHub Release API and a small total visit counter using Count API. These counters are external, public metrics; the site does not collect names, keys, or chat data.
 
 ## Files
 
