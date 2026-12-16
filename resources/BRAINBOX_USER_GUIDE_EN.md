@@ -1,10 +1,10 @@
-# BrainBox Core 0.3.1-beta — setup and user guide
+# BrainBox Core 0.4.0-beta — setup and user guide
 
 BrainBox supports local GGUF models and OpenAI API models. It is a portable Windows x64 application; no installer is needed. In this release, local language models use the **CPU and system RAM**, without GPU acceleration. OpenAI API requires internet access, your own key, and separate API billing under OpenAI's terms.
 
 ## 1. First launch
 
-1. [Download the BrainBox Core ZIP](https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.3.1-beta/BrainBox-Core-0.3.1-beta-win-x64.zip).
+1. [Download the BrainBox Core ZIP](https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.4.0-beta/BrainBox-Core-0.4.0-beta-win-x64.zip).
 2. Fully extract it to a normal folder such as `C:\BrainBox`. Do not launch it from inside the ZIP viewer.
 3. Run `LunaLocalLlm.exe` from the extracted folder.
 4. On first launch, read the component terms shown by the app and accept them if you agree.
@@ -60,6 +60,13 @@ Select your microphone and playback device in settings. Whisper transcribes spee
 
 ## 6. Updates and help
 
-Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.3.1-beta) and [report an issue](https://github.com/ValeronVibeLab/BrainBox/issues/new). Include the version, steps, and error text without keys or private data.
+Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.4.0-beta) and [report an issue](https://github.com/ValeronVibeLab/BrainBox/issues/new). Include the version, steps, and error text without keys or private data.
 
 This is an experimental beta release. Redistribution rights for the included Lira voice model remain unconfirmed.
+
+
+## Modular memory
+
+Open Memory Modules in development mode. Full history and initial analysis are enabled by default. Context Inspector and periodic analysis are off. Project and Tools sections are enabled. Reset restores factory defaults.
+
+In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, installed dependencies, created and ran a graphical game, wrote documentation and completed the task. This single result does not guarantee success on other tasks.
