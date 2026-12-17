@@ -67,6 +67,8 @@ This is an experimental beta release. Redistribution rights for the included Lir
 
 ## Modular memory
 
-Open Memory Modules in development mode. Full history and initial analysis are enabled by default. Context Inspector and periodic analysis are off. Project and Tools sections are enabled. Reset restores factory defaults.
+Enable Development mode and open Memory Modules. Choose the context strategy and configure history, working memory and analysis modules. Full history and initial analysis are enabled by default. Context Inspector and periodic analysis are off by default. Project and Tools sections are enabled.
 
-In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, installed dependencies, created and ran a graphical game, wrote documentation and completed the task. This single result does not guarantee success on other tasks.
+Enable periodic analysis when needed and set the interval in the panel. Context Inspector lets you examine saved model requests. Diagnostic data may include project contents; check archives for secrets before sharing. Reset restores factory module settings.
+
+In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, created and ran a graphical game, and wrote documentation. A single result does not guarantee success on other tasks.
