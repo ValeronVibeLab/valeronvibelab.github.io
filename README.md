@@ -1,6 +1,6 @@
 # ValeronVibeLab
 
-Static website for the ValeronVibeLab digital lab. Current site version: **0.2.9**.
+Static website for the ValeronVibeLab digital lab. Current site version: **0.2.10**.
 
 The site does not collect names, keys, or chat data.
 
@@ -24,7 +24,7 @@ The site is served from the `main` branch root through GitHub Pages. A push to `
 
 ## Current BrainBox release
 
-BrainBox Core 0.3.1-beta is published as a GitHub pre-release. The site links directly to the release tag for the portable ZIP, Piper/eSpeak corresponding-source archive, and SHA-256 file. Large release assets stay in GitHub Releases rather than this repository.
+BrainBox Core 0.4.1-beta is the current GitHub pre-release. The site links to the portable ZIP and SHA-256 file. The Piper/eSpeak corresponding-source archive remains linked from 0.4.0-beta. Large release assets stay in GitHub Releases.
 
 The portable ZIP includes Lira Voice 70k. Its model-specific redistribution rights have not been independently confirmed; the project owner authorized publication with this uncertainty disclosed in the release notes and model card. The training audio corpus is not distributed.
 
