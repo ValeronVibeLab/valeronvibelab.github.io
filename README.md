@@ -24,7 +24,7 @@ The site is served from the `main` branch root through GitHub Pages. A push to `
 
 ## Current BrainBox release
 
-BrainBox Core 0.4.1-beta is the current GitHub pre-release. The site links to the portable ZIP and SHA-256 file. The Piper/eSpeak corresponding-source archive remains linked from 0.4.0-beta. Large release assets stay in GitHub Releases.
+BrainBox Core 0.4.2-beta is the current GitHub pre-release. The site links to the portable ZIP and SHA-256 file. The Piper/eSpeak corresponding-source archive remains linked from 0.4.0-beta. Large release assets stay in GitHub Releases.
 
 The portable ZIP includes Lira Voice 70k. Its model-specific redistribution rights have not been independently confirmed; the project owner authorized publication with this uncertainty disclosed in the release notes and model card. The training audio corpus is not distributed.
 

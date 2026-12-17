@@ -1,13 +1,13 @@
-# BrainBox Core 0.4.1-beta — setup and user guide
+# BrainBox Core 0.4.2-beta — setup and user guide
 
-The modular agent uses Full History and 26 development tools. Initial and periodic analysis are off for new installations. The analysis interval is 10 tool groups. Task observation and truncated tool-call recovery are off. Evidence observation and Context Inspector are on. Default context is 32768 tokens, maximum response 5280, temperature 0.7, Top P 0.95, Top K 40, Min P 0.05, repeat penalty 1.0, batch 2048, and microbatch 512. Full system access is off. Users select a model and workspace. The archive contains no personal paths, chats, keys, memory or logs.
+The modular agent uses Full History and 26 development tools. Initial and periodic analysis are off for new installations. The analysis interval is 10 tool groups. Task observation and truncated tool-call recovery are off. Evidence observation and Context Inspector are on. Default context is 32768 tokens, maximum response 5280, temperature 0.7, Top P 0.95, Top K 40, Min P 0.05, repeat penalty 1.0, batch 2048, and microbatch 512. The agent iteration limit is 0 and task time limit is 1800 seconds. Full system access is off. Users select a model and workspace. The archive contains no personal paths, chats, keys, memory or logs.
 
 
 BrainBox supports local GGUF models and OpenAI API models. It is a portable Windows x64 application; no installer is needed. In this release, local language models use the **CPU and system RAM**, without GPU acceleration. OpenAI API requires internet access, your own key, and separate API billing under OpenAI's terms.
 
 ## 1. First launch
 
-1. [Download the BrainBox Core ZIP](https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.4.1-beta/BrainBox-Core-0.4.1-beta-win-x64.zip).
+1. [Download the BrainBox Core ZIP](https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.4.2-beta/BrainBox-Core-0.4.2-beta-win-x64.zip).
 2. Fully extract it to a normal folder such as `C:\BrainBox`. Do not launch it from inside the ZIP viewer.
 3. Run `LunaLocalLlm.exe` from the extracted folder.
 4. On first launch, read the component terms shown by the app and accept them if you agree.
@@ -63,7 +63,7 @@ Select your microphone and playback device in settings. Whisper transcribes spee
 
 ## 6. Updates and help
 
-Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.4.1-beta) and [report an issue](https://github.com/ValeronVibeLab/BrainBox/issues/new). Include the version, steps, and error text without keys or private data.
+Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.4.2-beta) and [report an issue](https://github.com/ValeronVibeLab/BrainBox/issues/new). Include the version, steps, and error text without keys or private data.
 
 This is an experimental beta release. Redistribution rights for the included Lira voice model remain unconfirmed.
 
@@ -76,7 +76,7 @@ Enable periodic analysis when needed and set the interval in the panel. Context 
 
 In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, created and ran a graphical game, and wrote documentation. A single result does not guarantee success on other tasks.
 
-## Changes and checks in 0.4.1-beta
+## Changes and checks in 0.4.2-beta
 
 This release adds configurable memory and analysis modules and persists window and panel layout. Development mode validates tool arguments and displays operation results. Whisper handles speech recognition and Piper/Lira handles synthesis.
 
