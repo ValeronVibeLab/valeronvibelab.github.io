@@ -72,3 +72,11 @@ Enable Development mode and open Memory Modules. Choose the context strategy and
 Enable periodic analysis when needed and set the interval in the panel. Context Inspector lets you examine saved model requests. Diagnostic data may include project contents; check archives for secrets before sharing. Reset restores factory module settings.
 
 In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, created and ran a graphical game, and wrote documentation. A single result does not guarantee success on other tasks.
+
+## Changes and checks in 0.4.0-beta
+
+This release adds configurable memory and analysis modules and persists window and panel layout. Development mode validates tool arguments and displays operation results. Whisper handles speech recognition and Piper/Lira handles synthesis.
+
+To inspect memory requests, enable Context Inspector in Memory Modules, run a request and open the diagnostic archive. Requests may contain project code and data. Disable the inspector when it is no longer needed.
+
+All 53 core checks passed. The Context Inspector suite also checked HTTP snapshot fidelity, full history, memory review boundaries and virtual environment exclusion. Some tests use simulated model responses. Individual Qwen experiments do not guarantee success on every task.
