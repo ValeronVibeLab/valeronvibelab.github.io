@@ -1,13 +1,13 @@
-# BrainBox Core 0.4.3-beta — setup and user guide
+# BrainBox Core 0.4.4-beta — setup and user guide
 
-The modular agent uses Full History and 26 development tools. Initial and periodic analysis are off for new installations. The analysis interval is 10 tool groups. Task observation and truncated tool-call recovery are off. Evidence observation and Context Inspector are on. Default context is 32768 tokens, maximum response 5280, temperature 0.7, Top P 0.95, Top K 40, Min P 0.05, repeat penalty 1.0, batch 2048, and microbatch 512. The agent iteration limit is 0 and task time limit is 1800 seconds. Full system access is off. Users select a model and workspace. The archive contains no personal paths, chats, keys, memory or logs.
+The modular agent uses Full History and 26 development tools. Initial and periodic analysis are off for new installations. The analysis interval is 10 tool groups. Task observation is on and truncated tool-call recovery is off. Evidence observation and Context Inspector are on. Default context is 32768 tokens, maximum response 5280, temperature 0.5, Top P 0.95, Top K 40, Min P 0.05, repeat penalty 1.0, batch 2048, and microbatch 512. The agent iteration limit is 0 and task time limit is 0 (unlimited). Full system access is off. Users select a model and workspace. The archive contains no personal paths, chats, keys, memory or logs.
 
 
 BrainBox supports local GGUF models and OpenAI API models. It is a portable Windows x64 application; no installer is needed. In this release, local language models use the **CPU and system RAM**, without GPU acceleration. OpenAI API requires internet access, your own key, and separate API billing under OpenAI's terms.
 
 ## 1. First launch
 
-1. [Download the BrainBox Core ZIP](https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.4.3-beta/BrainBox-Core-0.4.3-beta-win-x64.zip).
+1. [Download the BrainBox Core ZIP](https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.4.4-beta/BrainBox-Core-0.4.4-beta-win-x64.zip).
 2. Fully extract it to a normal folder such as `C:\BrainBox`. Do not launch it from inside the ZIP viewer.
 3. Run `LunaLocalLlm.exe` from the extracted folder.
 4. On first launch, read the component terms shown by the app and accept them if you agree.
@@ -63,7 +63,7 @@ Select your microphone and playback device in settings. Whisper transcribes spee
 
 ## 6. Updates and help
 
-Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.4.3-beta) and [report an issue](https://github.com/ValeronVibeLab/BrainBox/issues/new). Include the version, steps, and error text without keys or private data.
+Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.4.4-beta) and [report an issue](https://github.com/ValeronVibeLab/BrainBox/issues/new). Include the version, steps, and error text without keys or private data.
 
 This is an experimental beta release. Redistribution rights for the included Lira voice model remain unconfirmed.
 
@@ -76,6 +76,6 @@ Enable periodic analysis when needed and set the interval in the panel. Context 
 
 In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, created and ran a graphical game, and wrote documentation. A single result does not guarantee success on other tasks.
 
-## Changes and checks in 0.4.3-beta
+## Changes and checks in 0.4.4-beta
 
-Two unused Piper models were excluded, reducing the extracted package by 24.9 MiB. Seven Russian Lira synthesis checks and 60 regression tests passed.
+Model defaults and context settings now match the control profile. The model settings window is larger and scrolls with the mouse wheel without a visible scrollbar. The regression suite passed 61 checks.
