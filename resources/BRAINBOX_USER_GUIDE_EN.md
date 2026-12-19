@@ -1,13 +1,13 @@
-# Project Orfen 0.6.0-beta — RECOMBINANT — setup and user guide
+# Project Orfen 0.6.1-beta — RECOMBINANT — setup and user guide
 
-Project Orfen 0.6.0-beta — RECOMBINANT. Intelligence evolves. Use local or cloud models, organize chats and work with files in Development mode.
+Project Orfen 0.6.1-beta — RECOMBINANT. Intelligence evolves. Use local or cloud models, organize chats and work with files in Development mode.
 
 
 Orfen supports local GGUF models and OpenAI API models. It is a portable Windows x64 application; no installer is needed. In this release, local language models use the **CPU and system RAM**, without GPU acceleration. OpenAI API requires internet access, your own key, and separate API billing under OpenAI's terms.
 
 ## 1. First launch
 
-1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.6.0-beta/Project-Orfen-0.6.0-beta-win-x64.zip).
+1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.6.1-beta/Project-Orfen-0.6.1-beta-win-x64.zip).
 2. Fully extract it to a normal folder such as `C:\Orfen`. Do not launch it from inside the ZIP viewer.
 3. Run `Orfen.exe` from the extracted folder.
 4. On first launch, read the component terms shown by the app and accept them if you agree.
@@ -63,7 +63,7 @@ Enable Context Inspector in context settings. Open Requests and responses and Mo
 
 ## 6. Updates and help
 
-Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.6.0-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.
+Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.6.1-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.
 
 This is the experimental RECOMBINANT beta. Intelligence evolves. Models are supplied separately.
 
@@ -76,6 +76,6 @@ Enable periodic analysis when needed and set the interval in the panel. Context 
 
 In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, created and ran a graphical game, and wrote documentation. A single result does not guarantee success on other tasks.
 
-## Changes in 0.6.0-beta — RECOMBINANT
+## Changes in 0.6.1-beta — RECOMBINANT
 
 Fixed OpenAI API request compatibility. Reasoning effort can be selected for supported models. Cloud events are labeled OpenAI API. Model selection, the chat sidebar and agent status alignment have been refined.
