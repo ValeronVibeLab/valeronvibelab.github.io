@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BrainBox Core — MUTAGEN | ValeronVibeLab</title>
+<meta name="description" content="BrainBox Core 0.5.0-beta MUTAGEN. Portable Windows AI chat, local GGUF, OpenAI API and development tools.">
+<style>
+:root{color-scheme:dark;--bg:#101116;--panel:#191b23;--line:#30313d;--accent:#b69cff;--text:#eeeef5;--muted:#a9a9bb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}
+a{color:var(--accent)}a:hover{color:#e0d4ff}header{border-bottom:1px solid var(--line);background:#14151b}
+.bar,main,footer{max-width:1180px;margin:auto;padding:20px 24px}.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:23px;font-weight:750;color:var(--text);text-decoration:none}.brand b{color:var(--accent)}
+nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav a{text-decoration:none}button,.btn{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);padding:8px 14px}
+.btn{display:inline-block;text-decoration:none}.primary{background:#a887ff;color:#15101f;font-weight:700;border-color:#b69aff}.primary:hover{color:#15101f;background:#c2aaff}
+main{padding-top:38px}.eyebrow{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(30px,5vw,54px);line-height:1.15;margin:10px 0}h2{line-height:1.25}p{margin:8px 0 16px}.lead{font-size:20px;color:var(--muted);max-width:800px}
+.actions,.tags{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.tag{border:1px solid var(--line);border-radius:20px;padding:3px 12px;color:var(--muted);font-size:14px}
+section{margin:38px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.tile, .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}.tile h3{margin:0 0 7px}.tile p{color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.shot{padding:0;text-align:left;overflow:hidden}.shot img{width:100%;display:block;aspect-ratio:1951/1000;object-fit:contain;background:#111217}.shot span{display:block;padding:10px 14px}
+dialog{max-width:96vw;max-height:95vh;background:#171820;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px}dialog::backdrop{background:#000c}dialog img{max-width:90vw;max-height:76vh;display:block;margin:auto}.viewer-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px}
+footer{color:var(--muted);border-top:1px solid var(--line)}[hidden]{display:none!important}
+</style></head>
+<body><header><div class="bar"><a class="brand" href="index.html#home">Valeron<b>VibeLab</b></a><nav>
+<a href="index.html#home" data-ru="Главная" data-en="Home"></a><a href="index.html#downloads" data-ru="Загрузки" data-en="Downloads"></a><a href="guide.html" data-ru="Руководство" data-en="Guide"></a>
+<button type="button" onclick="language('ru')">RU</button><button type="button" onclick="language('en')">EN</button></nav></div></header>
+<main>
+<div class="eyebrow">BrainBox Core · Windows x64</div>
+<h1>BrainBox Core 0.5.0-beta — MUTAGEN</h1><p class="lead">Intelligence evolves.</p>
+<p class="lead" data-ru="Портативная среда для общения с ИИ и работы с программным кодом. Запускайте локальные GGUF-модели или подключайте OpenAI API." data-en="A portable workspace for AI conversations and coding. Run local GGUF models or connect to OpenAI API."></p>
+<div class="actions"><a class="btn primary" href="https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.5.0-beta/BrainBox-Core-0.5.0-beta-win-x64.zip" data-ru="Скачать Windows x64" data-en="Download Windows x64"></a>
+<a class="btn" href="guide.html" data-ru="Руководство" data-en="User guide"></a><a class="btn" href="https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.5.0-beta">GitHub Release ↗</a></div>
+<div class="tags"><span class="tag">Windows 10/11 x64</span><span class="tag">GGUF</span><span class="tag">OpenAI API</span><span class="tag" data-ru="Режим разработки" data-en="Development mode"></span></div>
+<section><h2 data-ru="Возможности" data-en="Features"></h2><div class="grid">
+<article class="tile"><h3 data-ru="Чат" data-en="Chat"></h3><p data-ru="Потоковые ответы, отдельные беседы, история и адаптивная прокрутка." data-en="Streaming responses, separate conversations, history and adaptive scrolling."></p></article>
+<article class="tile"><h3 data-ru="Разработка" data-en="Development"></h3><p data-ru="Агент работает с файлами и инструментами в выбранной рабочей папке. Задачу можно остановить." data-en="The agent uses file tools in a selected workspace. Tasks can be stopped."></p></article>
+<article class="tile"><h3 data-ru="Контекст" data-en="Context"></h3><p data-ru="Настройки моделей и контекста, Context Inspector для просмотра запросов." data-en="Model and context settings, with Context Inspector for reviewing requests."></p></article>
+<article class="tile"><h3 data-ru="Наблюдение" data-en="Monitoring"></h3><p data-ru="Статистика, события и ход выполнения задачи помогают следить за работой агента." data-en="Statistics, events and task progress help you follow the agent’s work."></p></article>
+</div></section>
+<section><h2 data-ru="Скриншоты" data-en="Screenshots"></h2><p data-ru="Нажмите на снимок для увеличения. Локальные пути скрыты." data-en="Select a screenshot to enlarge it. Local paths are hidden."></p><div id="gallery" class="gallery"></div></section>
+<section class="panel"><h2 data-ru="Первый запуск" data-en="Getting started"></h2>
+<p data-ru="Полностью распакуйте ZIP и запустите LunaLocalLlm.exe. Установите Microsoft Visual C++ 2015–2022 x64 Redistributable при необходимости. Выберите собственную GGUF-модель и загрузите её." data-en="Extract the ZIP fully and run LunaLocalLlm.exe. Install Microsoft Visual C++ 2015–2022 x64 Redistributable if needed. Select and load your own GGUF model."></p>
+<p data-ru="Модели поставляются отдельно. Для OpenAI API нужны интернет, собственный ключ и доступ к модели. Публичная комплектация не содержит голосовой подсистемы." data-en="Models are supplied separately. OpenAI API requires internet access, your own key and model access. The public edition excludes voice features."></p>
+<a href="https://aka.ms/vc14/vc_redist.x64.exe">Microsoft Visual C++ x64 ↗</a> · <a href="guide.html" data-ru="Полное руководство" data-en="Full guide"></a></section>
+<section><h2 data-ru="Исходники и контрольные суммы" data-en="Source and checksums"></h2>
+<a href="https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.5.0-beta/BrainBox-Core-0.5.0-beta-source.zip" data-ru="Публичные исходники" data-en="Public source"></a> ·
+<a href="https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.5.0-beta/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="https://github.com/ValeronVibeLab/BrainBox">GitHub ↗</a></section>
+</main><footer>ValeronVibeLab · BrainBox Core</footer>
+<dialog id="viewer"><img id="large" alt=""><div class="viewer-bar"><button id="prev" aria-label="Previous">‹</button><span id="caption"></span><button id="next" aria-label="Next">›</button><button id="close" aria-label="Close">×</button></div></dialog>
+<script>
+const shots=[
+ [1,'Панель разработки и журнал','Development panel and log'],
+ [3,'Загрузка модели','Loading a model'],
+ [4,'Модель готова','Model ready'],
+ [5,'Режим разработки','Development mode'],
+ [6,'Потоковый ответ','Streaming response']
+];
+let lang='ru',current=0;const dialog=document.querySelector('#viewer');
+function language(l){lang=l;document.documentElement.lang=l;document.querySelectorAll('[data-ru]').forEach(e=>e.textContent=e.dataset[l]);localStorage.setItem('vvl-language',l);renderGallery()}
+function renderGallery(){const g=document.querySelector('#gallery');g.replaceChildren();shots.forEach((s,i)=>{const b=document.createElement('button');b.className='shot';const im=document.createElement('img');im.src='assets/brainbox-050/brainbox-'+s[0]+'.webp';im.alt=s[lang==='ru'?1:2];im.loading='lazy';const label=document.createElement('span');label.textContent=im.alt;b.append(im,label);b.onclick=()=>{current=i;show();dialog.showModal()};g.append(b)})}
+function show(){const s=shots[current],label=s[lang==='ru'?1:2];document.querySelector('#large').src='assets/brainbox-050/brainbox-'+s[0]+'.webp';document.querySelector('#large').alt=label;document.querySelector('#caption').textContent=label+' · '+(current+1)+' / '+shots.length}
+function step(n){current=(current+n+shots.length)%shots.length;show()}
+document.querySelector('#prev').onclick=()=>step(-1);document.querySelector('#next').onclick=()=>step(1);document.querySelector('#close').onclick=()=>dialog.close();
+dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+language(localStorage.getItem('vvl-language')==='en'?'en':'ru');
+</script></body></html>
