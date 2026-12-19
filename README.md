@@ -1,6 +1,6 @@
 # ValeronVibeLab
 
-Static website for the ValeronVibeLab digital lab. Current site version: **0.2.11**.
+Static website for the ValeronVibeLab digital lab. Current site version: **0.2.12**.
 
 The site does not collect names, keys, or chat data.
 
@@ -24,7 +24,7 @@ The site is served from the `main` branch root through GitHub Pages. A push to `
 
 ## Current BrainBox release
 
-BrainBox Core 0.5.0-beta — MUTAGEN is the current GitHub release. Intelligence evolves. The site links to the public Windows x64 ZIP, public source and SHA256SUMS.txt. The public edition excludes voice features. GGUF models are supplied separately.
+BrainBox Core 0.5.1-beta — MUTAGEN is the current GitHub release. Intelligence evolves. The site links to the public Windows x64 ZIP, public source and SHA256SUMS.txt. The public edition excludes voice features. GGUF models are supplied separately.
 
 For future releases, keep download links disabled until the matching tagged release and each asset are published and verified. Do not add API keys, personal data, chat history, logs, or application archives to this repository.
 
