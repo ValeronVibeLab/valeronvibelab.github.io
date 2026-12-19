@@ -1,17 +1,17 @@
-# BrainBox Core 0.4.5-beta — setup and user guide
+# BrainBox Core 0.5.0-beta — MUTAGEN — setup and user guide
 
-The modular agent uses Full History and 26 development tools. Tool calls and results are restored across tasks in the same chat after restart. Initial analysis, task observation, evidence observation and Context Inspector are on. Periodic analysis and tool recovery are off. Automatic context planning is on with no fixed RAM cap, an 8 GiB reserve, 5% safety margin and 1 GiB additional reserve. Manual context is 32768, maximum response 5280, temperature 0.5, Top P 0.95, Top K 40, Min P 0.05, repeat penalty 1.0, batch 2048 and microbatch 512. Iteration and time limits are 0. Full system access is off. Users select the model and workspace.
+BrainBox Core 0.5.0-beta — MUTAGEN. Intelligence evolves. Use local or cloud models, organize chats and work with files in Development mode.
 
 
 BrainBox supports local GGUF models and OpenAI API models. It is a portable Windows x64 application; no installer is needed. In this release, local language models use the **CPU and system RAM**, without GPU acceleration. OpenAI API requires internet access, your own key, and separate API billing under OpenAI's terms.
 
 ## 1. First launch
 
-1. [Download the BrainBox Core ZIP](https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.4.5-beta/BrainBox-Core-0.4.5-beta-win-x64.zip).
+1. [Download the BrainBox Core ZIP](https://github.com/ValeronVibeLab/BrainBox/releases/download/v0.5.0-beta/BrainBox-Core-0.5.0-beta-win-x64.zip).
 2. Fully extract it to a normal folder such as `C:\BrainBox`. Do not launch it from inside the ZIP viewer.
 3. Run `LunaLocalLlm.exe` from the extracted folder.
 4. On first launch, read the component terms shown by the app and accept them if you agree.
-5. If voice features report that Microsoft Visual C++ Redistributable x64 is missing, install [Microsoft's official package](https://aka.ms/vc14/vc_redist.x64.exe), version 14.40.33810 or newer. Text chat can remain available without the voice runtime.
+5. Install [Microsoft Visual C++ 2015–2022 x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe) for the native engine if needed.
 
 You do not need to install Python, the .NET SDK, Git, or CUDA Toolkit for normal use. Language GGUF models are not bundled.
 
@@ -57,15 +57,15 @@ If the list is empty or the connection is refused, check the variable name, rest
 - Running a program through a tool normally asks for confirmation. **Full access** removes that confirmation; use it only for trusted tasks. Development mode is not an isolated sandbox. Back up important files.
 - Use **Stop response** to interrupt current generation.
 
-## 5. Voice features
+## 5. Context and monitoring
 
-Select your microphone and playback device in settings. Whisper transcribes speech locally; Piper speaks responses using the Lira voice. **Start conversation** begins the automatic voice cycle; **End conversation** stops it. With OpenAI API, message text goes to the cloud even when transcription and speech synthesis run locally. Check Windows microphone permission and keep speakers away from the microphone to reduce feedback.
+Enable Context Inspector in context settings. Open Requests and responses and Monitoring to review requests and task progress. Diagnostics may contain project text. The public edition excludes voice features.
 
 ## 6. Updates and help
 
-Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.4.5-beta) and [report an issue](https://github.com/ValeronVibeLab/BrainBox/issues/new). Include the version, steps, and error text without keys or private data.
+Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/BrainBox/releases/tag/v0.5.0-beta) and [report an issue](https://github.com/ValeronVibeLab/BrainBox/issues/new). Include the version, steps, and error text without keys or private data.
 
-This is an experimental beta release. Redistribution rights for the included Lira voice model remain unconfirmed.
+This is the experimental MUTAGEN beta. Intelligence evolves. Models are supplied separately.
 
 
 ## Modular memory
@@ -76,6 +76,6 @@ Enable periodic analysis when needed and set the interval in the panel. Context 
 
 In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, created and ran a graphical game, and wrote documentation. A single result does not guarantee success on other tasks.
 
-## Changes and checks in 0.4.5-beta
+## Changes and checks in 0.5.0-beta — MUTAGEN
 
 Automatic planning considers available RAM. The indicator beside the source selector shows context size and mode. memory_read omits exact duplicate text. Qwen3-Coder-Next Q3_K_L loaded with a 262144 context on 64 GB DDR4 without a GPU. Full-window stability remains unverified.
