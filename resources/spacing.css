@@ -1,0 +1,21 @@
+/* Shared spacing scale for page layouts and content groups. */
+:root {
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+}
+.catalog .card .project-version { color: var(--orfen-accent); }
+.catalog .card .project-more {
+  margin-top: var(--space-16);
+  background: var(--orfen-accent);
+  color: #101116;
+}
+.catalog .card .project-more:hover {
+  background: var(--orfen-accent);
+  color: #101116;
+  filter: brightness(1.1);
+}
+.catalog .card .project-more:active { filter: brightness(.92); }
