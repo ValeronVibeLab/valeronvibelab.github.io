@@ -3,12 +3,21 @@
 <title>Project Orfen — User Guide | ValeronVibeLab</title>
 <meta name="description" content="Step-by-step setup and usage guide for Project Orfen: local GGUF, OpenAI API, development mode and monitoring.">
 <style>
-:root{color-scheme:dark;--bg:#101116;--panel:#191b23;--line:#30313d}
-*{box-sizing:border-box}body{margin:0;background:var(--bg)}a{}a:hover{}header{background:#14151b;border-bottom:1px solid var(--line)}.bar{max-width:980px;margin:auto;padding:var(--space-16) var(--space-24);display:flex;align-items:center;justify-content:space-between;gap:var(--space-12);flex-wrap:wrap}.brand{text-decoration:none}.brand b{}.toplinks{display:flex;gap:var(--space-16);align-items:center;flex-wrap:wrap}.toplinks a{text-decoration:none}button{cursor:pointer}button[aria-pressed="true"]{}main{max-width:980px;margin:auto;padding:var(--space-32) var(--space-24) var(--space-32)}.intro{}.downloads{display:flex;gap:var(--space-12);flex-wrap:wrap;margin:var(--space-24) 0 var(--space-32)}.downloads a{text-decoration:none}article{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:var(--space-24) var(--space-24)}h1{}h2{margin:var(--space-32) 0 var(--space-12)}h3{margin:var(--space-24) 0 var(--space-12)}p{margin:var(--space-12) 0}li{margin:var(--space-8) 0;padding-left:var(--space-4)}ol,ul{padding-left:var(--space-24)}code{background:#272534;border-radius:4px;padding:2px var(--space-4)}@media(max-width:600px){main{padding:var(--space-24) var(--space-16)}article{padding:var(--space-16)}h1{}.bar{padding:var(--space-12) var(--space-16)}}
-</style><link rel="stylesheet" href="resources/typography.css"><link rel="stylesheet" href="resources/colors.css"><link rel="stylesheet" href="resources/controls.css"><link rel="stylesheet" href="resources/spacing.css"></head><body><header><div class="bar"><a class="brand" href="index.html#home">Valeron<b>VibeLab</b></a><div class="toplinks"><a href="index.html#brainbox-core" id="project-link">Project Orfen</a><a href="index.html#downloads" id="download-link">Downloads</a><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button></div></div></header>
-<main><div class="intro" id="eyebrow">PROJECT ORFEN · 0.6.1-beta</div><div class="downloads"><a href="resources/ORFEN_USER_GUIDE_RU.md" download id="ru-file">Download Russian Markdown</a><a href="resources/ORFEN_USER_GUIDE_EN.md" download id="en-file">Download English Markdown</a></div><article id="ru-guide" lang="ru"><h1>Project Orfen 0.6.1-beta — RECOMBINANT</h1>
-<p>Руководство пользователя · Windows x64</p>
-<h2>1. Начало работы</h2>
+body{margin:0;background:var(--bg);min-height:100vh;display:flex;flex-direction:column}
+.guide-page{width:100%;max-width:1120px;margin:auto;flex:1;min-height:0;padding:var(--space-32) var(--space-24)}
+.guide-back{display:inline-block;margin-bottom:var(--space-16)}
+.guide-page .intro{margin:var(--space-8) 0}
+.guide-page .downloads{display:flex;gap:var(--space-12);flex-wrap:wrap;margin:var(--space-24) 0 var(--space-32)}
+.guide-page article{border:0;background:transparent;padding:0}
+.guide-page h2{margin:var(--space-32) 0 var(--space-12)}
+.guide-page h3{margin:var(--space-24) 0 var(--space-12)}
+.guide-page p{margin:var(--space-12) 0}
+.guide-page li{margin:var(--space-8) 0;padding-left:var(--space-4)}
+.guide-page ol,.guide-page ul{padding-left:var(--space-24)}
+.guide-page code{background:#272534;border-radius:4px;padding:2px var(--space-4)}
+@media(max-width:700px){.guide-page{padding:var(--space-24) var(--space-16) var(--space-32)}}
+</style><link rel="stylesheet" href="resources/site-shell.css"><link rel="stylesheet" href="resources/typography.css"><link rel="stylesheet" href="resources/colors.css"><link rel="stylesheet" href="resources/controls.css"><link rel="stylesheet" href="resources/spacing.css"></head><body><header><div class="bar"><a class="brand" href="index.html#home" aria-label="ValeronVibeLab"><img src="assets/vvl-header.webp" alt="ValeronVibeLab — Independent Digital Laboratory" width="2400" height="300"></a><nav class="site-nav" aria-label="ValeronVibeLab"><div class="nav-links"><a href="index.html#home" data-nav="home">Home</a><a href="index.html#lab" data-nav="lab">About</a><a href="index.html#feedback" data-nav="feedback">Feedback</a></div><div class="nav-actions"><div class="language" role="group" aria-label="Language"><button data-lang="ru" aria-pressed="false">RU</button><button data-lang="en" aria-pressed="true">EN</button></div><a class="nav-downloads" href="index.html#downloads" data-nav="downloads">Downloads</a></div></nav></div></header>
+<main class="guide-page"><a class="guide-back" href="index.html#brainbox-core">← Project Orfen</a><h1 id="guide-title">User guide</h1><p class="intro">0.6.1-beta · RECOMBINANT</p><div class="downloads"><a href="resources/ORFEN_USER_GUIDE_RU.md" download id="ru-file">Download Russian Markdown</a><a href="resources/ORFEN_USER_GUIDE_EN.md" download id="en-file">Download English Markdown</a></div><article id="ru-guide" lang="ru"><h2>1. Начало работы</h2>
 <ol>
 <li><a href="https://github.com/ValeronVibeLab/Orfen/releases/download/v0.6.1-beta/Project-Orfen-0.6.1-beta-win-x64.zip">Скачайте архив Project Orfen</a>.</li>
 <li>Полностью распакуйте ZIP в обычную папку, например <code>C:\Orfen</code>. Запустите <code>Orfen.exe</code> из этой папки.</li>
@@ -61,9 +70,7 @@
 <li>При нехватке памяти уменьшите контекст или выберите меньшую модель.</li>
 <li>Если проблема сохраняется, проверьте <a href="https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.6.1-beta">страницу выпуска</a> и <a href="https://github.com/ValeronVibeLab/Orfen/issues/new">сообщите о проблеме</a>. Укажите версию, шаги и текст ошибки без ключей и приватных данных.</li>
 </ul>
-</article><article id="en-guide" lang="en"><h1>Project Orfen 0.6.1-beta — RECOMBINANT</h1>
-<p>User guide · Windows x64</p>
-<h2>1. Getting started</h2>
+</article><article id="en-guide" lang="en"><h2>1. Getting started</h2>
 <ol>
 <li><a href="https://github.com/ValeronVibeLab/Orfen/releases/download/v0.6.1-beta/Project-Orfen-0.6.1-beta-win-x64.zip">Download the Project Orfen ZIP</a>.</li>
 <li>Fully extract it to a normal folder such as <code>C:\Orfen</code>. Run <code>Orfen.exe</code> from that folder.</li>
@@ -116,5 +123,23 @@
 <li>If memory is insufficient, reduce the context size or choose a smaller model.</li>
 <li>If the problem persists, check the <a href="https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.6.1-beta">release page</a> and <a href="https://github.com/ValeronVibeLab/Orfen/issues/new">report an issue</a>. Include the version, steps, and error text without keys or private data.</li>
 </ul>
-</article><section><h2>Modular agent / Модульный агент</h2><p>The modular agent uses Full History and 26 development tools. Initial and periodic analysis are off for new installations. The analysis interval is 10 tool groups. Task observation and truncated tool-call recovery are off. Evidence observation and Context Inspector are on. Default context is 32768 tokens, maximum response 5280, temperature 0.7, Top P 0.95, Top K 40, Min P 0.05, repeat penalty 1.0, batch 2048, and microbatch 512. The agent iteration limit is 0 and task time limit is 1800 seconds. Full system access is off. Users select a model and workspace. The archive contains no personal paths, chats, keys, memory or logs.</p><p>Модульный агент использует Full History и 26 инструментов разработки. Для новой установки первоначальный и периодический анализ выключены. Интервал анализа равен 10 группам инструментов. Наблюдение задачи и восстановление оборванного вызова выключены. Сбор фактов и Context Inspector включены. Контекст по умолчанию 32768 токенов, максимальный ответ 5280, температура 0,7, Top P 0,95, Top K 40, Min P 0,05, Repeat penalty 1,0, batch 2048, microbatch 512. Лимит рабочих итераций 0, время задачи 1800 секунд. Полный доступ выключен. Модель и рабочая папка выбираются пользователем. Архив не содержит личных путей, чатов, ключей, памяти и журналов.</p></section></main>
-<script>let language=localStorage.getItem('vvl-language');if(language!=='ru'&&language!=='en')language=(navigator.language||'en').toLowerCase().startsWith('ru')?'ru':'en';function show(){document.documentElement.lang=language;document.querySelector('#ru-guide').hidden=language!=='ru';document.querySelector('#en-guide').hidden=language!=='en';document.querySelector('#download-link').textContent=language==='ru'?'Загрузки':'Downloads';document.querySelector('#ru-file').textContent=language==='ru'?'Скачать руководство на русском (Markdown)':'Download Russian guide (Markdown)';document.querySelector('#en-file').textContent=language==='ru'?'Скачать руководство на английском (Markdown)':'Download English guide (Markdown)';document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===language)));}document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{language=b.dataset.lang;localStorage.setItem('vvl-language',language);show();}));show();</script></body></html>
+</article><section><h2>Modular agent / Модульный агент</h2><p>The modular agent uses Full History and 26 development tools. Initial and periodic analysis are off for new installations. The analysis interval is 10 tool groups. Task observation and truncated tool-call recovery are off. Evidence observation and Context Inspector are on. Default context is 32768 tokens, maximum response 5280, temperature 0.7, Top P 0.95, Top K 40, Min P 0.05, repeat penalty 1.0, batch 2048, and microbatch 512. The agent iteration limit is 0 and task time limit is 1800 seconds. Full system access is off. Users select a model and workspace. The archive contains no personal paths, chats, keys, memory or logs.</p><p>Модульный агент использует Full History и 26 инструментов разработки. Для новой установки первоначальный и периодический анализ выключены. Интервал анализа равен 10 группам инструментов. Наблюдение задачи и восстановление оборванного вызова выключены. Сбор фактов и Context Inspector включены. Контекст по умолчанию 32768 токенов, максимальный ответ 5280, температура 0,7, Top P 0,95, Top K 40, Min P 0,05, Repeat penalty 1,0, batch 2048, microbatch 512. Лимит рабочих итераций 0, время задачи 1800 секунд. Полный доступ выключен. Модель и рабочая папка выбираются пользователем. Архив не содержит личных путей, чатов, ключей, памяти и журналов.</p></section></main><footer><div class="foot"><span id="foot-label">ValeronVibeLab · Independent digital laboratory</span><div class="foot-right"><a href="https://github.com/ValeronVibeLab" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></footer>
+<script>
+let language;try{language=localStorage.getItem('vvl-language')}catch(e){}
+if(language!=='ru'&&language!=='en')language=(navigator.language||'en').toLowerCase().startsWith('ru')?'ru':'en';
+function show(){
+ document.documentElement.lang=language;
+ document.querySelector('#ru-guide').hidden=language!=='ru';
+ document.querySelector('#en-guide').hidden=language!=='en';
+ const ru=language==='ru';
+ document.querySelector('#guide-title').textContent=ru?'Руководство пользователя':'User guide';
+ const labels=ru?{home:'Главная',lab:'О лаборатории',feedback:'Обратная связь',downloads:'Загрузки'}:{home:'Home',lab:'About',feedback:'Feedback',downloads:'Downloads'};
+ document.querySelectorAll('[data-nav]').forEach(a=>a.textContent=labels[a.dataset.nav]);
+ document.querySelector('#foot-label').textContent='ValeronVibeLab · '+(ru?'Независимая цифровая лаборатория':'Independent digital laboratory');
+ document.querySelector('#ru-file').textContent=ru?'Скачать руководство на русском (Markdown)':'Download Russian guide (Markdown)';
+ document.querySelector('#en-file').textContent=ru?'Скачать руководство на английском (Markdown)':'Download English guide (Markdown)';
+ document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===language)));
+}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{language=b.dataset.lang;try{localStorage.setItem('vvl-language',language)}catch(e){}show();}));
+show();
+</script></body></html>
