@@ -1,0 +1,106 @@
+/* Shared interactive controls. Text links remain text links. */
+:root {
+  --control-height: 36px;
+  --control-padding: 16px;
+  --control-radius: 6px;
+  --control-neutral: #252632;
+  --control-hover: #30313d;
+}
+button, .btn, .downloads a {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--control-height);
+  min-height: var(--control-height);
+  padding: 0 var(--control-padding);
+  border: 0;
+  border-radius: var(--control-radius);
+  background: var(--control-neutral);
+  color: var(--heading);
+  box-shadow: none;
+  text-decoration: none;
+}
+button:hover, .btn:hover, .downloads a:hover {
+  background: var(--control-hover);
+  color: var(--heading);
+}
+button:active, .btn:active, .downloads a:active { filter: brightness(.92); }
+button:focus-visible, .btn:focus-visible, .downloads a:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+a.btn, .downloads a { color: var(--heading); }
+.toplinks button[aria-pressed="true"] { background: var(--lab-accent); color: #101116; }
+.primary-download, .download .primary-download,
+.model-card .primary-download, .language-catalog .model-actions .primary-download {
+  background: var(--lab-accent);
+  color: #101116;
+}
+.download-program .primary-download, .detail .primary-download {
+  background: var(--orfen-accent);
+  color: #101116;
+}
+.primary-download:hover, .download .primary-download:hover,
+.model-card .primary-download:hover, .language-catalog .model-actions .primary-download:hover,
+.download-program .primary-download:hover, .detail .primary-download:hover {
+  background: var(--lab-accent);
+  color: #101116;
+  filter: brightness(1.1);
+}
+.download-program .primary-download:hover, .detail .primary-download:hover {
+  background: var(--orfen-accent);
+}
+.download-program .primary-download, .detail .primary-download { color: #101116; }
+.additional-resources .btn { color: var(--lab-accent); }
+button:disabled, .btn.disabled {
+  opacity: .65;
+  cursor: not-allowed;
+  filter: none;
+}
+header .site-nav a[data-nav="downloads"] {
+  height: 40px;
+  min-height: 40px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: var(--control-radius);
+  background: var(--lab-accent);
+  color: #101116;
+  box-shadow: none;
+}
+header .site-nav a[data-nav="downloads"]:hover,
+header .site-nav a[data-nav="downloads"].active {
+  background: var(--lab-accent);
+  color: #101116;
+}
+header .site-nav a[data-nav="downloads"]:hover { filter: brightness(1.1); }
+header .site-nav .language button {
+  height: var(--control-height);
+  min-height: var(--control-height);
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+.gallery .dots button {
+  display: block;
+  width: 9px;
+  height: 9px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #515262;
+}
+.gallery .dots button.on { background: var(--text); }
+.gallery .dots button:hover { background: var(--muted); }
+.viewer button {
+  width: var(--control-height);
+  padding: 0;
+  background: transparent;
+  color: var(--text);
+}
+.viewer button:hover { background: var(--control-neutral); }
+
+button:disabled:hover, .btn.disabled:hover { background: var(--control-neutral); color: var(--heading); }
+.primary-download:active, .download .primary-download:active { filter: brightness(.92); }
