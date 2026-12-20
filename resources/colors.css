@@ -1,0 +1,49 @@
+/* Shared semantic colors. Existing surfaces remain defined by each page. */
+:root {
+  --heading: #F2F2F2;
+  --text: #C9CBD0;
+  --muted: #A0A2B2;
+  --lab-accent: #6E8CA6;
+  --orfen-accent: #9272D8;
+  --accent: var(--lab-accent);
+}
+body { color: var(--text); }
+h1, h2, h3, h4, strong { color: var(--heading); }
+p, li, .detail-intro, .feature-details p, .lab-copy p, .lab-copy li {
+  color: var(--text);
+}
+.small, .caption, .sectionhead, .project-summary, .model-spec,
+.file-row .small, footer, .intro, .placeholder { color: var(--muted); }
+a, .textlink, .release-links a { color: var(--lab-accent); }
+a:hover { color: var(--heading); }
+button, .btn { color: var(--heading); }
+.brand, .brand b { color: var(--heading); }
+header .site-nav a[data-nav], header .site-nav .language button {
+  color: var(--muted);
+}
+header .site-nav a[data-nav].active, header .site-nav a[data-nav]:hover,
+header .site-nav .language button[aria-pressed="true"],
+header .site-nav .language button:hover { color: var(--lab-accent); }
+header .site-nav a[data-nav="downloads"],
+header .site-nav a[data-nav="downloads"]:hover,
+.download .primary-download, .model-card .primary-download,
+.language-catalog .model-actions .primary-download,
+button[aria-pressed="true"] { color: #101116; }
+.catalog .card, .download-program, .detail { --accent: var(--orfen-accent); }
+.catalog .card .arrow, .download-program a, .program-details summary,
+.detail a, .feedback-page a[href$="-feedback"] { color: var(--orfen-accent); }
+.download-program .primary-download { color: #101116; }
+.download-program .primary-download:hover, .detail a:hover,
+.catalog .card .arrow:hover, .program-details summary:hover { color: var(--heading); }
+.download-program .primary-download:hover { color: #101116; }
+.gallery .dots button { background: #515262; }
+.gallery .dots button.on { background: var(--text); }
+.gallery .dots button:hover { background: var(--muted); }
+.gallery .frame:focus-visible, .gallery .dots button:focus-visible,
+.viewer button:focus-visible { outline-color: var(--text); }
+.viewer button { color: var(--text); }
+.viewer button:hover, .viewer button:active { color: var(--heading); }
+
+header .site-nav a[data-nav="downloads"].active { color: #101116; }
+.additional-resources .btn { color: var(--lab-accent); }
+#project-link { color: var(--orfen-accent); }
