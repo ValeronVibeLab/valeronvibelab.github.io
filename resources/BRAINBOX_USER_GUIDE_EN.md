@@ -1,81 +1,81 @@
-# Project Orfen 0.6.1-beta — RECOMBINANT — setup and user guide
+# Project Orfen 0.6.1-beta — RECOMBINANT
 
-Project Orfen 0.6.1-beta — RECOMBINANT. Intelligence evolves. Use local or cloud models, organize chats and work with files in Development mode.
+User guide · Windows x64
 
-
-Orfen supports local GGUF models and OpenAI API models. It is a portable Windows x64 application; no installer is needed. In this release, local language models use the **CPU and system RAM**, without GPU acceleration. OpenAI API requires internet access, your own key, and separate API billing under OpenAI's terms.
-
-## 1. First launch
+## 1. Getting started
 
 1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.6.1-beta/Project-Orfen-0.6.1-beta-win-x64.zip).
-2. Fully extract it to a normal folder such as `C:\Orfen`. Do not launch it from inside the ZIP viewer.
-3. Run `Orfen.exe` from the extracted folder.
-4. On first launch, read the component terms shown by the app and accept them if you agree.
-5. Install [Microsoft Visual C++ 2015–2022 x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe) for the native engine if needed.
+2. Fully extract it to a normal folder such as `C:\Orfen`. Run `Orfen.exe` from that folder.
+3. On first launch, read the component terms and accept them if you agree.
+4. If the native engine requires the system component, install [Microsoft Visual C++ 2015–2022 x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe).
 
-You do not need to install Python, the .NET SDK, Git, or CUDA Toolkit for normal use. Language GGUF models are not bundled.
+Normal use does not require an installer, Python, the .NET SDK, Git, or CUDA Toolkit. Download GGUF models separately. Local generation in this build uses CPU and system RAM.
 
-## 2. Local GGUF model
+## 2. Connecting models
 
-1. Choose a model according to **system RAM** on the [Downloads page](https://valeronvibelab.github.io/#downloads). GPU video memory cannot make up for insufficient RAM in this release. Memory use also depends on context size and other applications.
-2. Download its GGUF file; if a model is split, keep every part in the same folder. The recommended files have not each been tested with the bundled llama.cpp.
-3. In Orfen, choose **Local GGUF** as the source, select the model file on your computer, and press **Load**.
-4. Wait for the ready state. Type a message in the chat box and press **Send**.
-5. Unload the current model before selecting another. If memory is insufficient, reduce context size or choose a smaller model.
+### Local GGUF
 
-After loading, local generation does not require internet access.
+1. Choose a model on the [Downloads page](https://valeronvibelab.github.io/#downloads), considering available RAM, context size, and other running applications.
+2. Download the GGUF. For a split model, place all parts in the same folder.
+3. Select **Local GGUF** as the source, choose the model file, and click **Load**. Wait for the ready state.
+4. Unload the current model before switching. If memory is insufficient, reduce the context size or choose a smaller model.
 
-## 3. OpenAI API connection
+Local generation works offline after loading.
 
-Create a key on [OpenAI's API keys page](https://platform.openai.com/api-keys). ChatGPT subscriptions and OpenAI API usage are billed separately. The complete secret key is only shown when you create it, so store it securely. **Do not paste the key into a chat or share it with anyone.**
+### OpenAI API
 
-### Set the key in Windows
+1. Create a key on the [OpenAI API keys page](https://platform.openai.com/api-keys). Store it securely and keep it out of chats. API usage is billed separately from ChatGPT subscriptions.
+2. Close Orfen. Press **Win + R**, enter `sysdm.cpl`, and open **Advanced → Environment Variables…**. Create a user variable named `OPENAI_API_KEY` with the complete key as its value.
+3. Restart Orfen. If it cannot see the variable, also restart the application you launch it from.
+4. Select **OpenAI API**, click **Refresh models**, choose an available model, and click **Connect API**. Use **Disconnect API** to end the connection.
 
-1. Close Orfen.
-2. Press **Win + R**, enter `sysdm.cpl`, and press Enter.
-3. Open **Advanced** → **Environment Variables…**.
-4. Under **User variables**, click **New…**. Set the variable name to `OPENAI_API_KEY` and its value to your complete secret API key. Confirm with **OK**.
-5. Start Orfen again. Orfen reads the environment variable and does not store the key in its own settings.
+Cloud generation requires internet access. Model availability and charges depend on your API account.
 
-If Orfen was already open, close it completely and restart it. You may also need to restart the program from which you launch Orfen so it receives the updated environment.
+## 3. Working with chats
 
-### Connect a model in Orfen
+Create a separate chat for a new task. Enter a message and click **Send**. Use **Stop response** to interrupt generation.
 
-1. Select **OpenAI API** in the **Source** field.
-2. Click **Refresh models**. Orfen requests the list of GPT models available to your key.
-3. Select a model from the list.
-4. Click **Connect API** and wait for the ready state. You can now send messages normally.
-5. Click **Disconnect API** when you want to end the connection.
+Use **Instructions** to set general rules. You can also set instructions for an individual chat. Keep keys and passwords out of them.
 
-If the list is empty or the connection is refused, check the variable name, restart Orfen, verify internet access, and check model access on your API account. Review charges and limits in your OpenAI dashboard. Token counts displayed by Orfen are not monetary prices.
+## 4. Model settings
 
-## 4. Chats, instructions, and development mode
+Open **Model settings** when the model is available for configuration. Generation parameters affect responses. Available fields depend on the source and model. Reasoning effort can be selected for supported cloud models.
 
-- Create a separate chat for a new task. Chat history and settings are stored on your PC under `%LocalAppData%\LunaLocalLlm`.
-- Set general rules in **Instructions**. You can also add chat-specific instructions. Do not put secrets in them.
-- For file work, enable **Development mode** and select your project folder. Review model operations in the Development log. Check the actual files: a model's text response alone does not prove a file changed.
-- Running a program through a tool normally asks for confirmation. **Full access** removes that confirmation; use it only for trusted tasks. Development mode is not an isolated sandbox. Back up important files.
-- Use **Stop response** to interrupt current generation.
+Factory values provide the starting configuration. User settings may differ. Choose values for your task and model limits, changing them gradually.
 
-## 5. Context and monitoring
+## 5. Development mode
 
-Enable Context Inspector in context settings. Open Requests and responses and Monitoring to review requests and task progress. Diagnostics may contain project text. The public edition excludes voice features.
+Enable **Development mode** and select a working folder. Review model actions in the Development log. Check actual file changes and command results.
 
-## 6. Updates and help
+**Full access** removes confirmation for launching programs through the tool. Use it only for trusted tasks. Development mode is not an isolated sandbox. Back up important files before working.
 
-Back up important user data and projects before replacing a version. Extract a new version into a separate folder; do not copy models, keys, or chats into it unless needed. If something fails, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.6.1-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.
+## 6. Context management
 
-This is the experimental RECOMBINANT beta. Intelligence evolves. Models are supplied separately.
+Open **Context settings**. The **Context and diagnostics** window contains context mode, memory, and agent module settings. Initial and periodic analysis are configured separately. The periodic interval applies when periodic analysis is enabled.
 
+Automatic context selection considers available resources. For manual selection, consider model size, context window, and free RAM. Settings and recommendations depend on your computer's configuration.
 
-## Modular memory
+## 7. Context Inspector
 
-Enable Development mode and open Memory Modules. Choose the context strategy and configure history, working memory and analysis modules. Full history and initial analysis are enabled by default. Context Inspector and periodic analysis are off by default. Project and Tools sections are enabled.
+Enable **Context Inspector** in **Context and diagnostics** when you need to inspect request composition. Open **Requests and responses** to review available diagnostics. Context Inspector saves requests and responses in the diagnostic archive.
 
-Enable periodic analysis when needed and set the interval in the panel. Context Inspector lets you examine saved model requests. Diagnostic data may include project contents; check archives for secrets before sharing. Reset restores factory module settings.
+Diagnostic records can contain project text. Check them for secrets before sharing.
 
-In one experiment Qwen3-30B-A3B-Instruct-2507 Q4_K_M on CPU with 64 GB RAM prepared a Python environment, created and ran a graphical game, and wrote documentation. A single result does not guarantee success on other tasks.
+## 8. Monitoring
 
-## Changes in 0.6.1-beta — RECOMBINANT
+Open **Monitoring**. **Live** shows current resources and request metrics, including generation speed and context use when measurements are available. **Archive** lets you review saved reports.
 
-Fixed OpenAI API request compatibility. Reasoning effort can be selected for supported models. Cloud events are labeled OpenAI API. Model selection, the chat sidebar and agent status alignment have been refined.
+A dash indicates an unavailable measurement. The metrics available depend on the model source.
+
+## 9. User data
+
+The standard Public profile is stored in `%LocalAppData%\Orfen.Public`. If `portable-profile.enabled` is next to the application, the profile uses `Profile\Orfen.Public` beside it. When the new profile is absent, the application may migrate compatible data from a legacy profile.
+
+Back up your profile and working projects before updating. Extract a new version into a separate folder. Keep your OpenAI key separate from chats and diagnostic archives.
+
+## 10. Troubleshooting
+
+- If a model fails to load, check all GGUF parts, free RAM, and the Visual C++ system component.
+- If OpenAI API fails to connect, check `OPENAI_API_KEY`, restart the application, and verify internet access and model availability.
+- If memory is insufficient, reduce the context size or choose a smaller model.
+- If the problem persists, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.6.1-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.

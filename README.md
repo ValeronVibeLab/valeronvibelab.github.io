@@ -9,7 +9,10 @@ The site does not collect names, keys, or chat data.
 - `index.html` — self-contained static site (styles, scripts, and images embedded).
 - `resources/GLOBAL_INSTRUCTIONS_RU.md` and `resources/GLOBAL_INSTRUCTIONS_EN.md` — downloadable global instruction templates, available independently of BrainBox releases.
 - `guide.html` — bilingual Project Orfen setup and user guide.
-- `resources/BRAINBOX_USER_GUIDE_RU.md` and `resources/BRAINBOX_USER_GUIDE_EN.md` — downloadable copies of the guide.
+- `resources/ORFEN_USER_GUIDE_RU.md` and `resources/ORFEN_USER_GUIDE_EN.md` — primary sources for the user guide.
+- `resources/BRAINBOX_USER_GUIDE_RU.md` and `resources/BRAINBOX_USER_GUIDE_EN.md` — compatibility copies for previously published links.
+
+When updating the guide, synchronously update the Russian and English Markdown and HTML versions. Keep the sections, instructions, technical details, warnings, and links consistent. Update the compatibility copies as well.
 - `.nojekyll` — retained for GitHub Pages.
 
 ## Local review
