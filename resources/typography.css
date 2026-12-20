@@ -1,0 +1,54 @@
+/* Shared typography for the site and user guide. */
+:root {
+  --font-family: system-ui, sans-serif;
+  --text-h1: 28px;
+  --text-h2: 22px;
+  --text-h3: 18px;
+  --text-card: 16px;
+  --text-body: 15px;
+  --text-control: 14px;
+  --text-secondary: 13px;
+  --text-caption: 12px;
+  --weight-heading: 600;
+  --weight-body: 400;
+  --weight-control: 500;
+  --leading-body: 1.6;
+  --leading-heading: 1.3;
+}
+body {
+  font-family: var(--font-family);
+  font-size: var(--text-body);
+  font-weight: var(--weight-body);
+  line-height: var(--leading-body);
+}
+h1, h2, h3, h4 {
+  font-weight: var(--weight-heading);
+  line-height: var(--leading-heading);
+}
+h1 { font-size: var(--text-h1); }
+h2 { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
+h4, .model-card h3, .project-name, .project-lead strong {
+  font-size: var(--text-card);
+  font-weight: var(--weight-heading);
+}
+nav a, button, .btn, .site-nav a[data-nav], .site-nav .language button,
+.download .primary-download, .model-card .primary-download,
+.guide-promo a {
+  font-size: var(--text-control);
+  font-weight: var(--weight-control);
+}
+.small, .arrow, .update p, .model-spec, .project-summary,
+.file-row span:last-child {
+  font-size: var(--text-secondary);
+}
+footer, .tag, .eyebrow, .sectionhead, .caption {
+  font-size: var(--text-caption);
+}
+.eyebrow { font-weight: var(--weight-control); }
+strong { font-weight: var(--weight-heading); }
+
+button, .btn { font-family: inherit; line-height: inherit; }
+.brand { font-size: var(--text-h3); font-weight: var(--weight-heading); }
+table { font-size: var(--text-secondary); }
+th { font-weight: var(--weight-heading); }
