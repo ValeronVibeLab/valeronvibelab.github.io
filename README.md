@@ -27,6 +27,6 @@ The site is served from the `main` branch root through GitHub Pages. A push to `
 
 ## Current Project Orfen release
 
-Project Orfen 0.6.0-beta — RECOMBINANT is available from the [GitHub release](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.6.0-beta). The Public edition excludes voice features. GGUF models are supplied separately.
+Project Orfen 0.7.0-beta — SYMBIOSIS is available from the [GitHub release](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.7.0-beta). The Public edition excludes voice features. GGUF models are supplied separately.
 
 Official site: https://valeronvibelab.github.io/
