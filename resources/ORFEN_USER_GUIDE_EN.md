@@ -1,10 +1,10 @@
-# Project Orfen 0.8.0-beta — METAMORPH
+# Project Orfen 0.8.1-beta — METAMORPH
 
 User guide · Windows x64
 
 ## 1. Getting started
 
-1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.8.0-beta/Orfen-0.8.0-beta-METAMORPH-Public-win-x64.zip).
+1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.8.1-beta/Orfen-0.8.1-beta-METAMORPH-Public-win-x64.zip).
 2. Fully extract it to a normal folder such as `C:\Orfen`. Run `Orfen.exe` from that folder.
 3. On first launch, read the component terms and accept them if you agree.
 4. If the native engine requires the system component, install [Microsoft Visual C++ 2015–2022 x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe).
@@ -67,9 +67,9 @@ Open **Monitoring**. **Live** shows current resources and request metrics, inclu
 
 A dash indicates an unavailable measurement. The metrics available depend on the model source.
 
-## METAMORPH 0.8.0-beta
+## METAMORPH 0.8.1-beta
 
-Formatted Markdown streams with tables, links and code syntax highlighting. Regular chat supports conversation search, Markdown export, editing a user message, regenerating and deleting. Joint conversations support model participation and ordering. Settings, monitoring and logs open in the chat area; context and memory tabs expose their respective components. Public excludes voice features; models are distributed separately.
+Formatted Markdown streams with tables, links and code syntax highlighting. Regular chat supports conversation search, Markdown export, editing a user message, regenerating and deleting. Joint conversations support model participation and ordering. Settings, monitoring and logs open in the chat area; context and memory tabs expose their respective components. Corrective update 0.8.1 prevents repeated streaming text and Markdown rebuilds and keeps the final message height aligned with the streamed display. Public builds validate and isolate the pinned runtime. Public excludes voice features; models are distributed separately.
 
 ## 9. User data
 
@@ -82,4 +82,4 @@ Back up your profile and working projects before updating. Extract a new version
 - If a model fails to load, check all GGUF parts, free RAM, and the Visual C++ system component.
 - If OpenAI API fails to connect, check `OPENAI_API_KEY`, restart the application, and verify internet access and model availability.
 - If memory is insufficient, reduce the context size or choose a smaller model.
-- If the problem persists, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.8.0-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.
+- If the problem persists, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.8.1-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.

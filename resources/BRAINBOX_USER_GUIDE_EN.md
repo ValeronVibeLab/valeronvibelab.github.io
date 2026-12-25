@@ -1,10 +1,10 @@
-# Project Orfen 0.6.1-beta — RECOMBINANT
+# Project Orfen 0.8.1-beta — METAMORPH
 
 User guide · Windows x64
 
 ## 1. Getting started
 
-1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.6.1-beta/Project-Orfen-0.6.1-beta-win-x64.zip).
+1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.8.1-beta/Orfen-0.8.1-beta-METAMORPH-Public-win-x64.zip).
 2. Fully extract it to a normal folder such as `C:\Orfen`. Run `Orfen.exe` from that folder.
 3. On first launch, read the component terms and accept them if you agree.
 4. If the native engine requires the system component, install [Microsoft Visual C++ 2015–2022 x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe).
@@ -47,17 +47,17 @@ Factory values provide the starting configuration. User settings may differ. Cho
 
 Enable **Development mode** and select a working folder. Review model actions in the Development log. Check actual file changes and command results.
 
-**Full access** removes confirmation for launching programs through the tool. Use it only for trusted tasks. Development mode is not an isolated sandbox. Back up important files before working.
+**Run without confirmation** removes confirmation for launching programs through the tool. Use it only for trusted tasks. Development mode is not an isolated sandbox. Back up important files before working.
 
 ## 6. Context management
 
-Open **Context settings**. The **Context and diagnostics** window contains context mode, memory, and agent module settings. Initial and periodic analysis are configured separately. The periodic interval applies when periodic analysis is enabled.
+Open **Settings** to configure context, memory and agent options in the unified panel. Initial and periodic analysis are configured separately. The periodic interval applies when periodic analysis is enabled.
 
 Automatic context selection considers available resources. For manual selection, consider model size, context window, and free RAM. Settings and recommendations depend on your computer's configuration.
 
 ## 7. Context Inspector
 
-Enable **Context Inspector** in **Context and diagnostics** when you need to inspect request composition. Open **Requests and responses** to review available diagnostics. Context Inspector saves requests and responses in the diagnostic archive.
+Enable **Context Inspector** in **Settings** when you need to inspect request composition. Open **Requests and responses** to review available diagnostics. Context Inspector saves requests and responses in the diagnostic archive.
 
 Diagnostic records can contain project text. Check them for secrets before sharing.
 
@@ -66,6 +66,10 @@ Diagnostic records can contain project text. Check them for secrets before shari
 Open **Monitoring**. **Live** shows current resources and request metrics, including generation speed and context use when measurements are available. **Archive** lets you review saved reports.
 
 A dash indicates an unavailable measurement. The metrics available depend on the model source.
+
+## METAMORPH 0.8.1-beta
+
+Formatted Markdown streams with tables, links and code syntax highlighting. Regular chat supports conversation search, Markdown export, editing a user message, regenerating and deleting. Joint conversations support model participation and ordering. Settings, monitoring and logs open in the chat area; context and memory tabs expose their respective components. Corrective update 0.8.1 prevents repeated streaming text and Markdown rebuilds and keeps the final message height aligned with the streamed display. Public builds validate and isolate the pinned runtime. Public excludes voice features; models are distributed separately.
 
 ## 9. User data
 
@@ -78,4 +82,4 @@ Back up your profile and working projects before updating. Extract a new version
 - If a model fails to load, check all GGUF parts, free RAM, and the Visual C++ system component.
 - If OpenAI API fails to connect, check `OPENAI_API_KEY`, restart the application, and verify internet access and model availability.
 - If memory is insufficient, reduce the context size or choose a smaller model.
-- If the problem persists, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.6.1-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.
+- If the problem persists, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.8.1-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.
