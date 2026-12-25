@@ -1,10 +1,10 @@
-# Project Orfen 0.8.1-beta — METAMORPH
+# Project Orfen 0.8.2-beta — METAMORPH
 
 User guide · Windows x64
 
 ## 1. Getting started
 
-1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.8.1-beta/Orfen-0.8.1-beta-METAMORPH-Public-win-x64.zip).
+1. [Download the Project Orfen ZIP](https://github.com/ValeronVibeLab/Orfen/releases/download/v0.8.2-beta/Orfen-0.8.2-beta-METAMORPH-Public-win-x64.zip).
 2. Fully extract it to a normal folder such as `C:\Orfen`. Run `Orfen.exe` from that folder.
 3. On first launch, read the component terms and accept them if you agree.
 4. If the native engine requires the system component, install [Microsoft Visual C++ 2015–2022 x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe).
@@ -82,4 +82,7 @@ Back up your profile and working projects before updating. Extract a new version
 - If a model fails to load, check all GGUF parts, free RAM, and the Visual C++ system component.
 - If OpenAI API fails to connect, check `OPENAI_API_KEY`, restart the application, and verify internet access and model availability.
 - If memory is insufficient, reduce the context size or choose a smaller model.
-- If the problem persists, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.8.1-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.
+- If the problem persists, check the [release page](https://github.com/ValeronVibeLab/Orfen/releases/tag/v0.8.2-beta) and [report an issue](https://github.com/ValeronVibeLab/Orfen/issues/new). Include the version, steps, and error text without keys or private data.
+## METAMORPH 0.8.2-beta
+
+The Development panel shows the current and next model, phase and turn duration. Its layout adapts to available width; duplicate context and speed metrics were removed. The Copy menu moved beside Events with all four actions preserved.
